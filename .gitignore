@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+papers_*.md
+papers_*.csv
