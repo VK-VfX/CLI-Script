@@ -1,6 +1,6 @@
 # paperfetch
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VK-VfX/CLI-Script/blob/claude/paperfetch-script-review-obbzjb/paperfetch_colab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VK-VfX/CLI-Script/blob/main/paperfetch_colab.ipynb)
 
 A general-purpose CLI for pulling academic papers on any topic from free,
 keyless research APIs — Semantic Scholar, CrossRef, and OSF Preprints — and
